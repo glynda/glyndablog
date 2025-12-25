@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlyndaBlog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div>
+          <h1>Welcome to Glynda's blog</h1>
+        </div>
+        <div>
+          <marquee
+            width="100%"
+            behavior="scroll"
+            direction="right"
+            scrollamount="10"
+          >
+            Welcome to Glynda's blog ❣❣❣
+          </marquee>
+        </div>
+      </nav>
+      <div>
+        <ul class="nav_links">
+          <li><a href="index.html">GlyndaBlog</a></li>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="form_area">
+        <h3>Please Register:</h3>
+        <form action="" method="post" class="form_login">
+          <table>
+            <tr>
+              <td><label for="fullname">Name:</label></td>
+              <td>
+                <input type="text" id="fullname" placeholder="name" />
+                <span>*</span>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="email">Email:</label></td>
+              <td>
+                <input type="email" id="email_register" placeholder="email" />
+                <span>*</span>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="password">Password:</label></td>
+              <td>
+                <input
+                  id="password_register"
+                  type="password"
+                  placeholder="password at least 8 chars"
+                />
+                <span>*</span>
+              </td>
+            </tr>
+          </table>
+          <div>
+            <button class="btnRegister" type="submit">Register</button>
+            <span class="message"></span>
+          </div>
+          <div class="link_for_login">
+            <h3>
+              Existing user?
+              <span> <a href="login.html">Login here</a></span>
+            </h3>
+          </div>
+        </form>
+      </div>
+      <footer><p>December 2025 &copy;GlyndaEstore</p></footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

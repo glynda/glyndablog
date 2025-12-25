@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 800px;
+  margin: auto;
+  /* background-color: rgb(203, 234, 223); */
+  line-height: 1.5;
+  font-family: sans-serif;
+}
+.ca_vacation {
+  align-items: center;
+}
+.btnSubmit,
+.btnLogin,
+.btnRegister,
+.btnSurvey {
+  background-color: rgb(6, 77, 77);
+  color: rgb(170, 205, 213);
+  padding: 10px 20px;
+  border-radius: 1.2em;
+  cursor: pointer;
+  border: none;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.about_estore {
+  margin-top: 50px;
+}
+.vacation_list {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style-type: none;
+}
+.nav_links,
+.cart {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  text-decoration: none;
+  list-style-type: none;
+}
+.vacation_lists {
+  display: flex;
+  justify-content: space-evenly;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+.input_radio input {
+  width: 15px;
+}
+.message,
+span {
+  color: red;
+}
+.nav_links a,
+.cart a,
+.btnLogin,
+.btnRegister {
+  display: inline-block;
+  background-color: rgb(6, 77, 77);
+  color: rgb(170, 205, 213);
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 1.2em;
+  width: 130px;
+  text-align: center;
+}
+.nav_links a:hover,
+.cart a:hover,
+.btnLogin:hover,
+.btnRegister:hover {
+  display: inline-block;
+  background-color: rgb(209, 90, 42);
+  color: rgb(170, 205, 213);
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 1.2em;
+  width: 130px;
+  text-align: center;
+}
+.prod_desc h2 {
+  margin: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+h1,
+h2 {
+  margin: 20px 0;
+}
+.survey_choices {
+  margin-top: 20px;
+}
+.form_area {
+  margin-top: 50px;
+}
+section {
+  margin-bottom: 80px;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgb(6, 77, 77);
+  color: rgb(170, 205, 213);
+  text-align: center; /* Optional: centers the text */
+  padding: 10px 0; /* Optional: adds some spacing */
+}
+
+.vac_details {
+  display: flex;
+  justify-content: center;
+}
+.vac_details img {
+  width: 100%;
+  height: 200px;
+}
+.vacation_lists {
+  margin: 20px 0;
+}
+.vac_img {
+  width: 100%;
+  height: 200px;
+}
+.vac_details p {
+  width: 80%;
+  margin-right: 10px;
+}
